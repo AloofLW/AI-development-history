@@ -32,7 +32,7 @@
 - [第十八章 复盘：七十年的是非题](chapters/18.md)
 - [附录 A 大事年表](chapters/appendices.md)
 
-> 注：文本版不含插图与思维导图，图见 PDF 版。
+> 注：文本版不含插图与思维导图。含全部插图的 PDF 版在这里：[下载 PDF](ai-development-history.pdf)（178 页，A5）。
 
 ## 内容概览
 
