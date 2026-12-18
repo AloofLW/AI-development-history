@@ -54,7 +54,7 @@
 
 转载或改编时请这样注明：
 
-> 《AI 发展史》，作者 Jone，采用 CC BY-NC-SA 4.0 授权。原文链接：https://github.com/AloofLW/AI-development-history
+> 《AI 发展史》，作者 AloofLW，采用 CC BY-NC-SA 4.0 授权。原文链接：https://github.com/AloofLW/AI-development-history
 
 商业授权请联系作者：https://github.com/AloofLW
 
